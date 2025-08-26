@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Investment Portal - Empowering National Growth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'pak-green': '#1B5E20',
+                        'pak-green-light': '#4CAF50',
+                        'pak-green-accent': '#81C784',
+                        'pak-cream': '#F8F9FA'
+                    },
+                    fontFamily: {
+                        'inter': ['Inter', 'sans-serif']
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="font-inter bg-white">
+    <!-- @COMPONENT: Header -->
+    <header class="bg-pak-green text-white">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between py-4">
+                <div class="flex items-center space-x-4">
+                    <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center">
+                        <i class="fas fa-landmark text-pak-green text-xl"></i>
+                    </div>
+                    <div>
+                        <h1 class="text-xl font-bold">Pakistan Investment Portal</h1>
+                        <p class="text-sm opacity-90">Government of Pakistan</p>
+                    </div>
+                </div>
+                <nav class="hidden md:flex space-x-8">
+                    <a href="#home" class="hover:text-pak-green-accent transition-colors font-medium">Home</a>
+                    <a href="#sectors" class="hover:text-pak-green-accent transition-colors font-medium">Investment Sectors</a>
+                    <a href="#projects" class="hover:text-pak-green-accent transition-colors font-medium">Projects</a>
+                    <a href="#about" class="hover:text-pak-green-accent transition-colors font-medium">About</a>
+                    <a href="#contact" class="hover:text-pak-green-accent transition-colors font-medium">Contact</a>
+                </nav>
+                <button class="md:hidden text-white">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+    <!-- @END_COMPONENT: Header -->
+
+    <!-- @COMPONENT: Hero Section -->
+    <section id="home" class="bg-gradient-to-br from-pak-green to-pak-green-light text-white py-20">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h1 class="text-5xl md:text-6xl font-bold mb-6 leading-tight">
+                        Empowering National Growth Through 
+                        <span class="text-pak-green-accent">Transparent Investment</span>
+                    </h1>
+                    <p class="text-xl mb-8 opacity-90 leading-relaxed">
+                        Join Pakistan's largest government-backed investment platform. Discover opportunities across Property, IT, Agriculture, Energy, and Textile sectors.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <button class="bg-white text-pak-green px-8 py-4 rounded-lg font-semibold hover:bg-pak-cream transition-colors">
+                            <i class="fas fa-chart-line mr-2"></i>
+                            Explore Investments
+                        </button>
+                        <button class="border-2 border-white text-white px-8 py-4 rounded-lg font-semibold hover:bg-white hover:text-pak-green transition-colors">
+                            <i class="fas fa-play mr-2"></i>
+                            How It Works
+                        </button>
+                    </div>
+                </div>
+                <div class="relative">
+                    <!-- Pakistani investment landscape illustration -->
+                    <div class="bg-white bg-opacity-10 backdrop-blur-sm rounded-2xl p-8">
+                        <!-- Modern building skyline with Pakistani flag colors -->
+                        <div class="grid grid-cols-4 gap-2 mb-6">
+                            <div class="bg-white bg-opacity-20 h-16 rounded"></div>
+                            <div class="bg-white bg-opacity-30 h-20 rounded"></div>
+                            <div class="bg-white bg-opacity-25 h-24 rounded"></div>
+                            <div class="bg-white bg-opacity-35 h-18 rounded"></div>
+                        </div>
+                        <div class="text-center">
+                            <p class="text-lg font-semibold mb-2">PKR 2.5+ Billion</p>
+                            <p class="opacity-90">Total Investments Facilitated</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Hero Section -->
+
+    <!-- @COMPONENT: Statistics Section -->
+    <section class="py-16 bg-pak-cream">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-pak-green mb-4">Investment Impact</h2>
+                <p class="text-lg text-gray-600 max-w-2xl mx-auto">Real-time statistics showcasing the growth and impact of investments across Pakistan</p>
+            </div>
+            
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="text-center bg-white p-8 rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-pak-green rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-dollar-sign text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-pak-green mb-2" data-counter="2500000000">0</h3>
+                    <p class="text-gray-600 font-medium">Total Investment (PKR)</p>
+                </div>
+                
+                <div class="text-center bg-white p-8 rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-pak-green-light rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-briefcase text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-pak-green mb-2" data-counter="147">0</h3>
+                    <p class="text-gray-600 font-medium">Active Projects</p>
+                </div>
+                
+                <div class="text-center bg-white p-8 rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-pak-green-accent rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-users text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-pak-green mb-2" data-counter="12500">0</h3>
+                    <p class="text-gray-600 font-medium">Registered Investors</p>
+                </div>
+                
+                <div class="text-center bg-white p-8 rounded-xl shadow-sm">
+                    <div class="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-chart-line text-white text-2xl"></i>
+                    </div>
+                    <h3 class="text-3xl font-bold text-pak-green mb-2" data-counter="85">0</h3>
+                    <p class="text-gray-600 font-medium">Success Rate (%)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Statistics Section -->
+
+    <!-- @COMPONENT: Investment Sectors -->
+    <section id="sectors" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-pak-green mb-4">Investment Sectors</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Explore diverse investment opportunities across Pakistan's key economic sectors</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Property Sector Card -->
+                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group cursor-pointer" data-sector="property">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-blue-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-blue-200 transition-colors">
+                            <i class="fas fa-building text-blue-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-pak-green mb-4">Property Development</h3>
+                        <p class="text-gray-600 mb-6">Residential and commercial real estate projects across major Pakistani cities</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Total Investment:</span>
+                                <span class="font-semibold text-pak-green">PKR 800M</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Active Projects:</span>
+                                <span class="font-semibold text-pak-green">23</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">ROI Range:</span>
+                                <span class="font-semibold text-green-600">12-18%</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-pak-green text-white py-3 rounded-lg font-semibold hover:bg-pak-green-light transition-colors">
+                            View Projects
+                        </button>
+                    </div>
+                </div>
+
+                <!-- IT Sector Card -->
+                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group cursor-pointer" data-sector="it">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-purple-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-purple-200 transition-colors">
+                            <i class="fas fa-laptop-code text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-pak-green mb-4">Information Technology</h3>
+                        <p class="text-gray-600 mb-6">Tech startups, software development, and digital infrastructure projects</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Total Investment:</span>
+                                <span class="font-semibold text-pak-green">PKR 500M</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Active Projects:</span>
+                                <span class="font-semibold text-pak-green">34</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">ROI Range:</span>
+                                <span class="font-semibold text-green-600">15-25%</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-pak-green text-white py-3 rounded-lg font-semibold hover:bg-pak-green-light transition-colors">
+                            View Projects
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Agriculture Sector Card -->
+                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group cursor-pointer" data-sector="agriculture">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-green-200 transition-colors">
+                            <i class="fas fa-seedling text-green-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-pak-green mb-4">Agriculture</h3>
+                        <p class="text-gray-600 mb-6">Modern farming, livestock, and agro-processing investments</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Total Investment:</span>
+                                <span class="font-semibold text-pak-green">PKR 600M</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Active Projects:</span>
+                                <span class="font-semibold text-pak-green">41</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">ROI Range:</span>
+                                <span class="font-semibold text-green-600">10-16%</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-pak-green text-white py-3 rounded-lg font-semibold hover:bg-pak-green-light transition-colors">
+                            View Projects
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Energy Sector Card -->
+                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group cursor-pointer" data-sector="energy">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-yellow-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-yellow-200 transition-colors">
+                            <i class="fas fa-solar-panel text-yellow-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-pak-green mb-4">Energy</h3>
+                        <p class="text-gray-600 mb-6">Renewable energy, solar, wind, and power generation projects</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Total Investment:</span>
+                                <span class="font-semibold text-pak-green">PKR 1.2B</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Active Projects:</span>
+                                <span class="font-semibold text-pak-green">18</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">ROI Range:</span>
+                                <span class="font-semibold text-green-600">14-22%</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-pak-green text-white py-3 rounded-lg font-semibold hover:bg-pak-green-light transition-colors">
+                            View Projects
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Textile Sector Card -->
+                <div class="bg-white border border-gray-200 rounded-xl shadow-lg hover:shadow-xl transition-all duration-300 group cursor-pointer" data-sector="textile">
+                    <div class="p-8">
+                        <div class="w-16 h-16 bg-red-100 rounded-full flex items-center justify-center mb-6 group-hover:bg-red-200 transition-colors">
+                            <i class="fas fa-tshirt text-red-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-pak-green mb-4">Textile</h3>
+                        <p class="text-gray-600 mb-6">Garment manufacturing, cotton processing, and export-oriented textile mills</p>
+                        <div class="space-y-3 mb-6">
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Total Investment:</span>
+                                <span class="font-semibold text-pak-green">PKR 400M</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">Active Projects:</span>
+                                <span class="font-semibold text-pak-green">31</span>
+                            </div>
+                            <div class="flex justify-between">
+                                <span class="text-gray-600">ROI Range:</span>
+                                <span class="font-semibold text-green-600">8-14%</span>
+                            </div>
+                        </div>
+                        <button class="w-full bg-pak-green text-white py-3 rounded-lg font-semibold hover:bg-pak-green-light transition-colors">
+                            View Projects
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Investment Cart Summary Card -->
+                <div class="bg-gradient-to-br from-pak-green to-pak-green-light text-white rounded-xl shadow-lg p-8">
+                    <div class="text-center">
+                        <div class="w-16 h-16 bg-white bg-opacity-20 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-shopping-cart text-white text-2xl"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold mb-4">Investment Cart</h3>
+                        <p class="mb-6 opacity-90">Review and manage your selected investment opportunities</p>
+                        <div class="bg-white bg-opacity-20 rounded-lg p-4 mb-6">
+                            <p class="text-lg font-semibold">Selected: <span data-cart-count="0">0</span> Projects</p>
+                            <p class="text-sm opacity-90">Total Value: PKR <span data-cart-total="0">0</span></p>
+                        </div>
+                        <button class="w-full bg-white text-pak-green py-3 rounded-lg font-semibold hover:bg-pak-cream transition-colors">
+                            <i class="fas fa-eye mr-2"></i>
+                            View Cart
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Investment Sectors -->
+
+    <!-- @COMPONENT: How It Works Section -->
+    <section class="py-20 bg-pak-cream">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-pak-green mb-4">How Investment Works</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Simple steps to start your investment journey with complete transparency and government backing</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8">
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-pak-green rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">1</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-pak-green mb-4">Register Account</h3>
+                    <p class="text-gray-600">Create your verified investor account with government authentication</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-pak-green-light rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">2</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-pak-green mb-4">Browse Projects</h3>
+                    <p class="text-gray-600">Explore verified investment opportunities across different sectors</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-pak-green-accent rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">3</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-pak-green mb-4">Invest Securely</h3>
+                    <p class="text-gray-600">Make secure investments through our government-backed platform</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="w-20 h-20 bg-green-600 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <span class="text-2xl font-bold text-white">4</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-pak-green mb-4">Track Returns</h3>
+                    <p class="text-gray-600">Monitor your investments and receive regular returns</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: How It Works Section -->
+
+    <!-- @COMPONENT: Investment Chart Section -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold text-pak-green mb-4">Investment Analytics</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">Real-time data and insights into Pakistan's investment landscape</p>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12">
+                <div class="bg-white border border-gray-200 rounded-xl p-8 shadow-lg">
+                    <h3 class="text-xl font-bold text-pak-green mb-6">Sector-wise Investment Distribution</h3>
+                    <canvas id="sectorChart" class="w-full h-64"></canvas>
+                </div>
+
+                <div class="bg-white border border-gray-200 rounded-xl p-8 shadow-lg">
+                    <h3 class="text-xl font-bold text-pak-green mb-6">Monthly Investment Growth</h3>
+                    <canvas id="growthChart" class="w-full h-64"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Investment Chart Section -->
+
+    <!-- @COMPONENT: Add Project Form Section -->
+    <section id="projects" class="py-20 bg-pak-cream">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-3xl md:text-4xl font-bold text-pak-green mb-4">Submit Investment Project</h2>
+                    <p class="text-lg text-gray-600">Add your project to Pakistan's national investment portal</p>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg p-8">
+                    <form id="projectForm" class="space-y-6">
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Project Name</label>
+                                <input type="text" id="projectName" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pak-green focus:border-pak-green" placeholder="Enter project name" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Sector</label>
+                                <select id="projectSector" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pak-green focus:border-pak-green" required>
+                                    <option value="">Select Sector</option>
+                                    <option value="property">Property Development</option>
+                                    <option value="it">Information Technology</option>
+                                    <option value="agriculture">Agriculture</option>
+                                    <option value="energy">Energy</option>
+                                    <option value="textile">Textile</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Investment Amount (PKR)</label>
+                                <input type="number" id="investmentAmount" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pak-green focus:border-pak-green" placeholder="0" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Project Location</label>
+                                <input type="text" id="projectLocation" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pak-green focus:border-pak-green" placeholder="City, Province" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Project Description</label>
+                            <textarea id="projectDescription" rows="4" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pak-green focus:border-pak-green" placeholder="Describe your project in detail..." required></textarea>
+                        </div>
+
+                        <div class="grid md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Timeline (Months)</label>
+                                <input type="number" id="projectTimeline" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pak-green focus:border-pak-green" placeholder="12" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-2">Expected ROI (%)</label>
+                                <input type="number" id="expectedROI" step="0.1" class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-pak-green focus:border-pak-green" placeholder="15.5" required>
+                            </div>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-2">Project Images</label>
+                            <div class="border-2 border-dashed border-gray-300 rounded-lg p-8 text-center hover:border-pak-green transition-colors">
+                                <i class="fas fa-cloud-upload-alt text-4xl text-gray-400 mb-4"></i>
+                                <p class="text-gray-600">Click to upload or drag and drop images</p>
+                                <input type="file" id="projectImages" multiple accept="image/*" class="hidden">
+                            </div>
+                        </div>
+
+                        <div class="flex justify-end space-x-4">
+                            <button type="button" class="px-8 py-3 border border-gray-300 text-gray-700 rounded-lg hover:bg-gray-50 transition-colors">
+                                Cancel
+                            </button>
+                            <button type="submit" class="px-8 py-3 bg-pak-green text-white rounded-lg hover:bg-pak-green-light transition-colors font-semibold">
+                                <i class="fas fa-plus mr-2"></i>
+                                Submit Project
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- @END_COMPONENT: Add Project Form Section -->
+
+    <!-- @COMPONENT: Footer -->
+    <footer class="bg-pak-green text-white py-16">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center space-x-3 mb-6">
+                        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center">
+                            <i class="fas fa-landmark text-pak-green"></i>
+                        </div>
+                        <h3 class="text-xl font-bold">Pakistan Investment Portal</h3>
+                    </div>
+                    <p class="text-pak-green-accent mb-4">Empowering national growth through transparent and secure investment opportunities.</p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="w-10 h-10 bg-pak-green-light rounded-full flex items-center justify-center hover:bg-white hover:text-pak-green transition-colors">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-pak-green-light rounded-full flex items-center justify-center hover:bg-white hover:text-pak-green transition-colors">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-pak-green-light rounded-full flex items-center justify-center hover:bg-white hover:text-pak-green transition-colors">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">About Portal</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Investment Guide</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Legal Framework</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Success Stories</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Investment Sectors</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Property Development</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Information Technology</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Agriculture</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Energy</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Textile</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Government Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Board of Investment</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">Ministry of Commerce</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">SECP</a></li>
+                        <li><a href="#" class="text-pak-green-accent hover:text-white transition-colors">State Bank of Pakistan</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-pak-green-light mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-pak-green-accent">&copy; 2024 Government of Pakistan. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0">
+                    <a href="#" class="text-pak-green-accent hover:text-white transition-colors">Privacy Policy</a>
+                    <a href="#" class="text-pak-green-accent hover:text-white transition-colors">Terms of Service</a>
+                    <a href="#" class="text-pak-green-accent hover:text-white transition-colors">Contact Support</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- @END_COMPONENT: Footer -->
+
+    <script>
+        (function() {
+            // Counter Animation
+            function animateCounters() {
+                const counters = document.querySelectorAll('[data-counter]');
+                counters.forEach(counter => {
+                    const target = parseInt(counter.getAttribute('data-counter'));
+                    const duration = 2000; // 2 seconds
+                    const increment = target / (duration / 16); // 60fps
+                    let current = 0;
+                    
+                    const updateCounter = () => {
+                        current += increment;
+                        if (current < target) {
+                            counter.textContent = Math.floor(current).toLocaleString();
+                            requestAnimationFrame(updateCounter);
+                        } else {
+                            counter.textContent = target.toLocaleString();
+                        }
+                    };
+                    
+                    updateCounter();
+                });
+            }
+
+            // Initialize charts
+            function initCharts() {
+                // Sector Distribution Chart
+                const sectorCtx = document.getElementById('sectorChart').getContext('2d');
+                new Chart(sectorCtx, {
+                    type: 'doughnut',
+                    data: {
+                        labels: ['Property', 'IT', 'Agriculture', 'Energy', 'Textile'],
+                        datasets: [{
+                            data: [800, 500, 600, 1200, 400],
+                            backgroundColor: ['#2196F3', '#9C27B0', '#4CAF50', '#FF9800', '#F44336'],
+                            borderWidth: 0
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        plugins: {
+                            legend: {
+                                position: 'bottom'
+                            }
+                        }
+                    }
+                });
+
+                // Growth Chart
+                const growthCtx = document.getElementById('growthChart').getContext('2d');
+                new Chart(growthCtx, {
+                    type: 'line',
+                    data: {
+                        labels: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'],
+                        datasets: [{
+                            label: 'Investment (PKR Million)',
+                            data: [200, 350, 280, 450, 380, 520],
+                            borderColor: '#1B5E20',
+                            backgroundColor: 'rgba(27, 94, 32, 0.1)',
+                            fill: true,
+                            tension: 0.4
+                        }]
+                    },
+                    options: {
+                        responsive: true,
+                        maintainAspectRatio: false,
+                        scales: {
+                            y: {
+                                beginAtZero: true
+                            }
+                        }
+                    }
+                });
+            }
+
+            // Form submission
+            function initForm() {
+                const form = document.getElementById('projectForm');
+                const uploadArea = document.querySelector('[for="projectImages"]')?.parentElement || document.querySelector('input[type="file"]').parentElement;
+                const fileInput = document.getElementById('projectImages');
+
+                // File upload area click
+                if (uploadArea && fileInput) {
+                    uploadArea.addEventListener('click', () => {
+                        fileInput.click();
+                    });
+                }
+
+                // Form submission
+                form.addEventListener('submit', (e) => {
+                    e.preventDefault();
+                    
+                    // TODO: Implement form validation and submission logic
+                    const formData = new FormData(form);
+                    
+                    // Show success message
+                    alert('Project submitted successfully! It will be reviewed by our team.');
+                    form.reset();
+                });
+            }
+
+            // Sector card interactions
+            function initSectorCards() {
+                const sectorCards = document.querySelectorAll('[data-sector]');
+                sectorCards.forEach(card => {
+                    card.addEventListener('click', () => {
+                        const sector = card.getAttribute('data-sector');
+                        // TODO: Navigate to sector detail page or show modal
+                        console.log(`Viewing ${sector} sector details`);
+                    });
+                });
+            }
+
+            // Initialize everything when DOM is loaded
+            document.addEventListener('DOMContentLoaded', () => {
+                animateCounters();
+                initCharts();
+                initForm();
+                initSectorCards();
+            });
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+        })();
+    </script>
+</body>
+</html>
